@@ -1,0 +1,33 @@
+name: picspileapp
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.8.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  animated_text_kit: ^4.2.3
+  flutter_staggered_grid_view: ^0.7.0
+  stylish_bottom_bar: ^1.1.1
+  image_picker: ^1.2.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - images/
+
+  fonts:
+    - family: Rolest
+      fonts:
+        - asset: assets/fonts/Rolest FREE.ttf
